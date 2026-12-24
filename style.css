@@ -1,0 +1,253 @@
+:root {
+    color-scheme: light;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #FFC107;
+    color: #333333;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 24px 40px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.brand-icon {
+    display: inline-block;
+    color: #333333;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.brand h2 {
+    margin: 0 0 5px;
+    color: #333333;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.brand p {
+    margin: 5px 0 0;
+    color: #333333;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.Decouvrez {
+    color: #333333;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 25px;
+}
+
+.menu {
+    width: 100%;
+    margin: auto;
+    padding: 24px 0;
+    text-align: center;
+}
+
+.eyebrow {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    background: #FFF0B3;
+    color: #173D2A;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.menu h1 {
+    margin: 0 0 20px;
+    color: #173D2A;
+    font-size: 32px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+.menu > p {
+    max-width: 800px;
+    margin: 0 auto;
+    color: #173D2A;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.menu-plats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.plat {
+    padding: 20px;
+    border: 1px solid #E5E5E5;
+    border-radius: 12px;
+    background: #FFFFFF;
+    box-shadow: 0 4px 10px rgba(23, 61, 42, 0.10);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plat:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(23, 61, 42, 0.18);
+}
+
+.plat h3 {
+    margin: 0 0 10px;
+    color: #173D2A;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.plat p {
+    margin: 10px 0 0;
+    color: #173D2A;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.search-box {
+    width: fit-content;
+    padding: 12px;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    background: #FFC107;
+}
+
+.search-box input {
+    width: auto;
+    padding: 8px;
+    border: 1px solid #333333;
+    border-radius: 4px;
+    background: #FFFFFF;
+    font-size: 16px;
+}
+
+.search-box button,
+.restaurant-card button {
+    padding: 8px 12px;
+    border: 1px solid #333333;
+    border-radius: 4px;
+    background: #FFFFFF;
+    color: #333333;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.search-box button:hover,
+.restaurant-card button:hover {
+    background: #FFF0B3;
+}
+
+.restaurant-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin-top: 24px;
+}
+
+.restaurant-card {
+    padding: 20px;
+    border: 1px solid #E5E5E5;
+    border-radius: 12px;
+    background: #FFFFFF;
+    box-shadow: 0 4px 10px rgba(23, 61, 42, 0.10);
+}
+
+.restaurant-card h3,
+.restaurant-card p,
+.restaurant-card .price {
+    color: #333333;
+}
+
+.restaurant-card h3 {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+
+.restaurant-card p,
+.restaurant-card .price {
+    margin: 8px 0;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.restaurant-card .price {
+    display: block;
+    font-weight: bold;
+}
+
+@media (max-width: 900px) {
+    .menu-plats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .menu h1 {
+        font-size: 27px;
+    }
+}
+
+@media (max-width: 600px) {
+    .header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .brand {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .container {
+        padding: 24px 16px;
+    }
+
+    .menu-plats {
+        grid-template-columns: 1fr;
+    }
+
+    .menu h1 {
+        font-size: 23px;
+    }
+
+    .menu > p {
+        font-size: 14px;
+    }
+
+    .plat {
+        padding: 15px;
+    }
+}
